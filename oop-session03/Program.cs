@@ -33,6 +33,26 @@
              */
 
             #endregion
+
+            #region Question02
+            /*
+             * Q2  Sealed Classes and Methods
+             * a)  What is the purpose of the sealed keyword when applied to a class?
+             * 
+             *    sealed class is a class that cannot be inherited
+             * 
+             * b)  What is the difference between a sealed class and a sealed method?
+             * 
+             *    sealed class  -> class cannot be inherited
+             *    sealed method -> sealed method inside derived class prevent overriding down the chain 
+             *                     means overriding chain stops here
+             * 
+             * c)  Can a sealed method be overridden? Why?
+             * 
+             *     no it cannot be overridden because it prevent overriding (stops overriding chain)
+             * 
+             */
+            #endregion
         }
     }
 }
